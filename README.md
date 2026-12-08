@@ -17,7 +17,7 @@ Oi, eu sou o **Matheus Ramos Guimarães**. Estudante de Informática para Intern
 
 </details>
 
-### Redes para me encontrar
+### Redes 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-ramos-guimar%C3%A3es-6a7207428)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/matheusregg/)
